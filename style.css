@@ -1,0 +1,385 @@
+/* ===========================
+   RESET
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    --bg: #0f1115;
+    --card: #1b1f27;
+    --cardHover: #252b36;
+    --accent: #ff6b00;
+    --accentDark: #e65f00;
+    --text: #ffffff;
+    --text2: #b7b7b7;
+    --border: #2d3440;
+    --danger: #e74c3c;
+    --success: #00c853;
+
+    --radius: 16px;
+    --shadow: 0 15px 35px rgba(0,0,0,.35);
+
+}
+
+body{
+
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Poppins", sans-serif;
+    min-height:100vh;
+    padding:30px;
+
+}
+
+.hidden{
+    display:none;
+}
+
+button{
+
+    cursor:pointer;
+    border:none;
+    transition:.3s;
+
+}
+
+input,
+textarea{
+
+    width:100%;
+    background:#181c23;
+    border:1px solid var(--border);
+    color:white;
+    padding:14px;
+    border-radius:12px;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+
+}
+
+input:focus,
+textarea:focus{
+
+    border-color:var(--accent);
+
+}
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+
+}
+
+.logo{
+
+    font-size:28px;
+    font-weight:700;
+
+}
+
+#newWorkoutBtn{
+
+    background:var(--accent);
+    color:white;
+    padding:14px 24px;
+    border-radius:12px;
+    font-size:15px;
+    font-weight:600;
+
+}
+
+#newWorkoutBtn:hover{
+
+    background:var(--accentDark);
+    transform:translateY(-2px);
+
+}
+
+.dashboard{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-bottom:35px;
+
+}
+
+.card{
+
+    background:var(--card);
+    padding:25px;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    background:var(--cardHover);
+    transform:translateY(-5px);
+
+}
+
+.card h3{
+
+    color:var(--text2);
+    font-weight:500;
+    margin-bottom:15px;
+
+}
+
+.card h1{
+
+    font-size:34px;
+    color:var(--accent);
+
+}
+
+.searchSection{
+
+    margin-bottom:35px;
+
+}
+
+#searchWorkout{
+
+    height:55px;
+
+}
+
+.workoutForm{
+
+    background:var(--card);
+    border-radius:18px;
+    padding:30px;
+    box-shadow:var(--shadow);
+    margin-bottom:40px;
+
+}
+
+.workoutForm h2{
+
+    margin-bottom:30px;
+
+}
+
+.formGroup{
+
+    margin-bottom:20px;
+
+}
+
+.formGroup label{
+
+    display:block;
+    margin-bottom:8px;
+    color:var(--text2);
+
+}
+
+.actionButtons{
+
+    display:flex;
+    gap:15px;
+    margin-top:25px;
+
+}
+
+#saveWorkoutBtn{
+
+    background:var(--success);
+    color:white;
+    padding:14px 25px;
+    border-radius:12px;
+    font-weight:600;
+
+}
+
+#cancelWorkoutBtn{
+
+    background:var(--danger);
+    color:white;
+    padding:14px 25px;
+    border-radius:12px;
+    font-weight:600;
+
+}
+
+#saveWorkoutBtn:hover,
+#cancelWorkoutBtn:hover{
+
+    transform:scale(1.04);
+
+}
+
+#addExerciseBtn{
+
+    background:var(--accent);
+    color:white;
+    padding:14px 25px;
+    border-radius:12px;
+    margin-top:15px;
+    margin-bottom:25px;
+
+}
+
+#addExerciseBtn:hover{
+
+    background:var(--accentDark);
+
+}
+
+.exerciseCard{
+
+    background:#15191f;
+    border:1px solid var(--border);
+    border-radius:16px;
+    padding:20px;
+    margin-bottom:25px;
+
+}
+
+.exerciseHeader{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    gap:15px;
+
+}
+
+.exerciseName{
+
+    flex:1;
+
+}
+
+.deleteExercise{
+
+    background:var(--danger);
+    color:white;
+    padding:12px 18px;
+    border-radius:10px;
+
+}
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:20px;
+
+}
+
+thead{
+
+    background:#20252d;
+
+}
+
+th{
+
+    padding:15px;
+    text-align:center;
+
+}
+
+td{
+
+    padding:12px;
+
+}
+
+tbody tr{
+
+    border-bottom:1px solid #2d3440;
+
+}
+
+tbody input{
+
+    text-align:center;
+
+}
+
+.addSet{
+
+    background:var(--accent);
+    color:white;
+    padding:12px 18px;
+    border-radius:10px;
+
+}
+
+.addSet:hover{
+
+    background:var(--accentDark);
+
+}
+
+.history{
+
+    margin-top:40px;
+
+}
+
+.history h2{
+
+    margin-bottom:25px;
+
+}
+
+#historyContainer{
+
+    display:grid;
+    gap:20px;
+
+}
+
+footer{
+
+    text-align:center;
+    margin-top:60px;
+    color:#777;
+
+}
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+gap:20px;
+
+}
+
+.exerciseHeader{
+
+flex-direction:column;
+
+}
+
+.actionButtons{
+
+flex-direction:column;
+
+}
+
+table{
+
+font-size:13px;
+
+}
+
+}
